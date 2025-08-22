@@ -1,0 +1,13 @@
+.searchBox form{
+    display:grid;
+    row-gap: 20px;
+    column-gap: 20px;
+    grid-template-columns: 200px auto;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+.textBox input{
+    width: 400px;
+    height: 20px;
+}
